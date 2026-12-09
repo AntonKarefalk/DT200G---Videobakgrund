@@ -8,26 +8,31 @@
 </head>
 
 <body>
-    <header>
-        <video autoplay loop playsinline preload="auto">
+    <header class="background">
+        <video autoplay loop playsinline muted preload="auto">
             <source src="images/BakgrundsVideo.mp4" type="video/mp4">
         </video>
 
-        <div>
+        <div class="video-text">
             <h1>Stybbersmark</h1>
             <p>Vackert ute i landet</p>
         </div>
     </header>
 
+    <section class="image">
+        <img src="images/poster.jpg" alt="Bild på Stybbersmark">
+    </section>
+
     <main>
         <section>
             <h2>Om videon</h2>
-            <p>aaa</p>
+            <p>Videon började som en 1 minut lång video på min framgård när det blåste. Videon spelades in på min telefon och var ungefär 60 mb stor vilket var för stort. Jag kapade ner så att videon var bara 15 sekunder lång och försämrade kvaliteten lite för att sänka den ner till 7 mb. Jag lade till en bild så att man fick se var den spelades in (Stybbersmark).</p>
         </section>
 
         <section>
             <h2>Om tekniken</h2>
-            <p>aaa</p>
+            <p>Jag kollade igenom koden hos Decoy webbsidan för att få en idé på hur koden skulle se ut som. Först så fungerade inte videon (när den var 60 mb stor) vilket ledde till att jag försökte minska den så mycket som möjligt eftersom jag trodde att det var därför videon inte spelades. Till slut så märkte jag att videon hos Decoy hade lagt in “muted”. Min video hade redan inget ljud men efter jag la in “muted” så spelades den äntligen.</p>
+            <a href="https://www.devocy.com/">Decoy</a>
         </section>
     </main>
 </body>
